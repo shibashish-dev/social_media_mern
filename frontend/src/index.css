@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@plugin "daisyui";
+@plugin "daisyui" {
+  themes: all;
+}
+@import 'nprogress/nprogress.css';

@@ -1,0 +1,84 @@
+# Repository-level .gitignore for social_media_mern
+# This file ignores common Node, build, OS, and editor files for both
+# frontend/ and backend/ projects, and ensures no .env files are tracked.
+
+# ---- Node / package managers ----
+node_modules/
+**/node_modules/
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
+
+# ---- Build / dist ----
+dist/
+build/
+**/dist/
+**/build/
+public/build/
+frontend/dist/
+frontend/build/
+backend/dist/
+backend/build/
+
+# ---- Environment files (do NOT track secrets) ----
+# Ignore all env files in any folder
+*.env
+**/*.env
+# Allow an example env file to be committed
+!.env.example
+!.env.local.example
+
+# ---- Logs ----
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ---- OS files ----
+.DS_Store
+Thumbs.db
+
+# ---- Editors ----
+.vscode/
+*.sublime-workspace
+*.sublime-project
+/.idea/
+*.swp
+
+# ---- Mac specific ----
+._*
+
+# ---- Frontend specific ----
+frontend/node_modules/
+frontend/.vite/
+frontend/.cache/
+frontend/.turbo/
+frontend/.parcel-cache/
+
+# ---- Backend specific ----
+backend/node_modules/
+backend/.cache/
+
+# ---- Storage/uploads and generated user content ----
+# Keep storage folder out of git (contains uploaded media)
+backend/storage/
+backend/src/storage/
+backend/src/uploads/
+
+# ---- Misc ----
+*.local
+.envrc
+.firebase/
+.cache/
+coverage/
+coverage/**
+
+# ---- Mac / Linux temp files ----
+*~
+*.tmp
+
+# ---- Lockfiles that are generated per-machine (optional) ----
+*.log
+
+# End of .gitignore
